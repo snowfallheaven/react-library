@@ -23,7 +23,7 @@ const Book = ({ book }) => {
          }
         </div>
         <div className="book__price">
-          {book.seldPrice ? (
+          {book.salePrice ? (
             <>
           <span className="book__price--normal">
             ${book.originalPrice.toFixed(2)}
