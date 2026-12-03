@@ -14,27 +14,27 @@ const Nav = () => {
   return (
     <nav>
       <div className="nav__container">
-        <a href="/">
+        <Link to="/">
           <img src={logo} alt="Library logo" className="logo" />
-        </a>
+        </Link>
         <ul className="nav__links">
           <li className="nav__list">
-            <a href="/" className="nav__link">
+            <Link to="/" className="nav__link">
               Home
-            </a>
+            </Link>
           </li>
           <li className="nav__list">
-            <a href="/" className="nav__link">
+            <Link to="/books" className="nav__link">
               Books
-            </a>
+            </Link>
           </li>
           <button className="btn__menu" onClick={openMenu}>
             <FontAwesomeIcon icon="bars" />
           </button>
           <li className="nav__icon">
-            <a href="/cart" className="nav__link">
+            <Link to="/cart" className="nav__link">
               <FontAwesomeIcon icon="shopping-cart" />
-            </a>
+            </Link>
             <span className="cart__length">3</span>
           </li>
         </ul>
@@ -44,15 +44,15 @@ const Nav = () => {
           </button>
           <ul className="menu__links">
             <li className="menu__list">
-              <a href="/" className="menu__link">
+              <Link to="/" className="menu__link">
                 Home
-              </a>
-              <a href="/books" className="menu__link">
+              </Link>
+              <Link to="/books" className="menu__link">
                 Books
-              </a>
-              <a href="/cart" className="menu__link">
+              </Link>
+              <Link to="/cart" className="menu__link">
                 Cart
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
