@@ -1,6 +1,7 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import logo from "../assets/Library.svg";
+import { Link } from 'react-router-dom';
 
 const Nav = () => {
   function openMenu() {
@@ -14,7 +15,7 @@ const Nav = () => {
   return (
     <nav>
       <div className="nav__container">
-        <Link to="/">
+        <Link to="/books">
           <img src={logo} alt="Library logo" className="logo" />
         </Link>
         <ul className="nav__links">
